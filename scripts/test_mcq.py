@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # ThermoMCQ
 # Skill design and implementation: @wengzige
-# Contributed exercise materials: Jiahe Chen (@kiritokazuto-001)
+# Exercise materials and skill refinement: Jiahe Chen (@kiritokazuto-001)
 # SPDX-License-Identifier: LicenseRef-Chemical-Thermodynamics-NC-1.0 — see ../LICENSE
 """Deterministic fixture, schema, permutation, grader and numeric checks.
 Does NOT run or assess an LLM. Authored conceptual keys are not independently certified by this script.

@@ -86,7 +86,7 @@ python3 resources/calc.py --request examples/flash.json
 
 ---
 
-[@wengzige](https://github.com/wengzige) 设计并搭建了这个 Skill，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供了部分习题材料。欢迎非商业使用和改编，分享时请[保留署名并注明改动](LICENSE)。学习资料和插画采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)，Python 代码另有非商业许可。
+[@wengzige](https://github.com/wengzige) 设计并搭建了这个 Skill，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供了部分习题材料，并结合习题对 Skill 进行了调优。欢迎非商业使用和改编，分享时请[保留署名并注明改动](LICENSE)。学习资料和插画采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)，Python 代码另有非商业许可。
 
 ## 一起改进 👋
 

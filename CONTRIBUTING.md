@@ -20,6 +20,6 @@
 
 分享改编版时，可以参考下面的写法，按实际情况补充贡献者和修改内容。
 
-> 本版基于 [ThermoMCQ](https://github.com/wengzige/thermo-mcq) 改编。原项目由 [@wengzige](https://github.com/wengzige) 设计和搭建，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供部分习题材料。
+> 本版基于 [ThermoMCQ](https://github.com/wengzige/thermo-mcq) 改编。原项目由 [@wengzige](https://github.com/wengzige) 设计和搭建，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供部分习题材料并结合习题对 Skill 进行了调优。
 >
 > 本版由 ______ 修改，主要改动为 ______。学习资料采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，代码许可随附。

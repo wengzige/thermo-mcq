@@ -1,6 +1,6 @@
 # ThermoMCQ
 # Skill design and implementation: @wengzige
-# Contributed exercise materials: Jiahe Chen (@kiritokazuto-001)
+# Exercise materials and skill refinement: Jiahe Chen (@kiritokazuto-001)
 # SPDX-License-Identifier: LicenseRef-Chemical-Thermodynamics-NC-1.0 — see ../LICENSE
 """Chemical thermodynamics: deterministic scalar helpers, SI by default.
 These functions evaluate supplied parameters, not a property database or simulator.

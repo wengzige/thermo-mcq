@@ -1,6 +1,6 @@
 # ThermoMCQ
 # Skill design and implementation: @wengzige
-# Contributed exercise materials: Jiahe Chen (@kiritokazuto-001)
+# Exercise materials and skill refinement: Jiahe Chen (@kiritokazuto-001)
 # SPDX-License-Identifier: LicenseRef-Chemical-Thermodynamics-NC-1.0 — see ../LICENSE
 """Reproducible, deterministic checks. scipy is only needed for independent test oracles."""
 import json, math, random, sys

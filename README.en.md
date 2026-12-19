@@ -86,7 +86,7 @@ Further reading in Chinese · [Inputs and units](resources/CONTRACT.md) · [Depe
 
 ---
 
-[@wengzige](https://github.com/wengzige) designed and built this skill. Jiahe Chen ([@kiritokazuto-001](https://github.com/kiritokazuto-001)) contributed exercise materials. Noncommercial use and adaptations are welcome. Please [keep the credits and describe your changes](LICENSE) when sharing. Original learning materials and artwork are covered by [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The Python code has separate noncommercial terms.
+[@wengzige](https://github.com/wengzige) designed and built this skill. Jiahe Chen ([@kiritokazuto-001](https://github.com/kiritokazuto-001)) contributed exercise materials and refined the skill based on them. Noncommercial use and adaptations are welcome. Please [keep the credits and describe your changes](LICENSE) when sharing. Original learning materials and artwork are covered by [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The Python code has separate noncommercial terms.
 
 ## Help improve ThermoMCQ
 
