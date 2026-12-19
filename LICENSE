@@ -1,8 +1,8 @@
-化工热力学学习助手（chemical-thermodynamics）
+ThermoMCQ · 化工热力学选择题（thermo-mcq）
 创始团队
   @wengzige（https://github.com/wengzige）负责 Skill 的整体设计与搭建。
   Jiahe Chen（@kiritokazuto-001，https://github.com/kiritokazuto-001）提供部分习题材料。
-项目地址：https://github.com/wengzige/chemical-thermodynamics
+项目地址：https://github.com/wengzige/thermo-mcq
 Copyright (c) 2026 wengzige and the respective contributors
 
 本项目公开源代码，接受非商业使用和改进。以下两部分按文件类型分别适用。
@@ -21,7 +21,7 @@ SKILL.md、说明文档、专题卡片、自编练习、示例、配置和数据
 
 二、原创 Python 代码
 
-《化工热力学学习助手代码非商业使用许可》1.0（项目自定条款）
+《ThermoMCQ 代码非商业使用许可》1.0（项目自定条款）
 LicenseRef-Chemical-Thermodynamics-NC-1.0
 
 1. 权利人许可任何人免费、非独占地在全球范围内，为非商业目的使用、运行、

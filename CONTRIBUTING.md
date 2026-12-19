@@ -1,4 +1,4 @@
-# 一起改进化工热力学学习助手
+# 一起改进 ThermoMCQ
 
 发现一个漏掉的条件，就值得提一次 Issue。比如“节流一定等焓”在出口动能不可忽略时还成立吗？写清题目条件、你看到的结论，以及你认为应当怎么改。能给出推导、反例或可复现的输入就更好了。
 
@@ -15,3 +15,11 @@
 3. 在 Pull Request 里说明修改理由和验证结果。请勿上传教材扫描件、未获授权的题目或含个人信息的截图。
 
 你保留自己贡献的权利。提交贡献表示你有权分享这些内容，并同意按[项目许可](LICENSE)中对应文件的条款提供该贡献。请保留[创始团队](README.md)两位成员及已有贡献者的署名，也欢迎用自己的 GitHub 用户名标注你的改进。
+
+## 转载署名
+
+分享改编版时，可以参考下面的写法，按实际情况补充贡献者和修改内容。
+
+> 本版基于 [ThermoMCQ](https://github.com/wengzige/thermo-mcq) 改编。原项目由 [@wengzige](https://github.com/wengzige) 设计和搭建，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供部分习题材料。
+>
+> 本版由 ______ 修改，主要改动为 ______。学习资料采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，代码许可随附。

@@ -1,12 +1,13 @@
 ---
-name: chemical-thermodynamics
+name: thermo-mcq
 license: CC BY-NC-SA 4.0 for original materials. Python code under separate noncommercial terms. See LICENSE.
 description: >-
-  面向天津大学本科《化工热力学》课程，按夏淑倩、马沛生、李永红主编的《化工热力学（第三版）》（化学工业出版社，2023 年）组织学习与计算。用于单选、多选、判断、截图辨题、按章复习、公式推导，以及状态方程、焓熵、热力循环、逸度和活度、相平衡、闪蒸、反应平衡等计算与模型检查。
-  Use for chemical thermodynamics coursework, phase equilibrium, energy balances and numerical checks.
+  化工热力学多选题、概念选择题、判断题与错题复盘。对照用户作答逐项分析漏选、错选与条件变化，支持截图、批量题和按章练习，也处理公式推导、状态方程、焓熵、热力循环、逸度与活度、相平衡、闪蒸和反应平衡计算。
+  面向天津大学《化工热力学》课程，参考夏淑倩、马沛生、李永红主编的《化工热力学（第三版）》（化学工业出版社，2023 年）。
+  Use for chemical thermodynamics multiple-choice and multiple-select questions, concept checks, derivations and calculations.
 ---
 
-# 化工热力学学习助手
+# ThermoMCQ · 化工热力学选择题
 
 **创始团队**　[@wengzige](https://github.com/wengzige) 负责 Skill 的整体设计与搭建，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供部分习题材料。
 
@@ -19,7 +20,7 @@ description: >-
 1. 先辨清题干要求选正确项、错误项、可能项还是必然项。核对否定词、选项原标签、图中坐标、正负号、上下标及偏导时的固定量。截图里已有的勾选不作依据。若关键局部看不清，指出需要补充的部分，继续其余题目。
 2. 独立判断每个选项的物理含义。接受等价公式、同义表达和语境明确的课程省略。检查量词、因果、参考态、方向和适用条件是否改变。不能凭“必然”“只有”等词直接判错，也不能额外假设条件来挽救错误断言。
 3. 区分可由反例否定的普遍命题与缺数据的具体问题。例如“真实气体节流一定降温”可判错，而一次给定气体节流是否降温，可能需要进出口状态或焦耳–汤姆孙系数。按明确题干优先，两个合理解释确实改变答案时再分别给条件。
-4. 核对组合选项、漏选、题干正反及选项字母。批量题按原题号集中列答案，再说明疑点。遇到课程评分与物理分析冲突时，只有用户提供可核对的判分依据才说明该平台口径。
+4. 核对组合选项、漏选、题干正反及选项字母。用户给了自己的答案时，先独立判断，再对照指出多选或漏选的项，解释改变结论的关键条件；选对了就直接确认。批量题按原题号集中列答案，再说明疑点。遇到课程评分与物理分析冲突时，只有用户提供可核对的判分依据才说明该平台口径。
 
 常规题无须读取全套资料。遇到争议，先看[分章概念辨析](references/exam/chapter-guide.md)，按需查看[选择题流程](references/exam/mcq-workflow.md)、[语义与条件变化](references/exam/semantic-judgment.md)和[常见歧义](references/exam/external-crosscheck.md)。
 

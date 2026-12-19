@@ -1,3 +1,3 @@
 interface:
-  display_name: "化工热力学学习助手"
-  short_description: "面向天津大学《化工热力学》课程，按夏淑倩等主编的第三版教材讲解概念、推导公式与复核计算"
+  display_name: "ThermoMCQ · 化工热力学选择题"
+  short_description: "逐项分析化工热力学多选题和概念题，找出漏选、错选的原因，也能按章练习和复核计算"
