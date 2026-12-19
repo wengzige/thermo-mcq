@@ -1,4 +1,6 @@
-# Chemical Thermodynamics · Project founder: @wengzige (https://github.com/wengzige)
+# Chemical Thermodynamics · Founding team
+# Skill design and implementation: @wengzige
+# Contributed exercise materials: Jiahe Chen (@kiritokazuto-001)
 # SPDX-License-Identifier: LicenseRef-Chemical-Thermodynamics-NC-1.0 — see ../LICENSE
 """Exact-edition locator. Python 3.9+, PyMuPDF. No network. No implicit mapping to other editions."""
 import argparse, hashlib, json, re, sys

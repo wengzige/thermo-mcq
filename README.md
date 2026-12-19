@@ -1,10 +1,15 @@
 # 化工热力学学习助手
 
-**创始人 [@wengzige](https://github.com/wengzige)**　·　[参与改进](CONTRIBUTING.md)　·　[非商业使用与署名](LICENSE)
-
-这个 [Agent Skill](SKILL.md) 面向[天津大学本科《化工热力学》课程](https://www.icourse163.org/course/tju-1002579001)，按夏淑倩、马沛生、李永红主编的 **《化工热力学（第三版）》**（化学工业出版社，2023 年）编排。项目由个人整理，使用同一本教材的其他学校同学也可以按章复习。
+这个 [Agent Skill](SKILL.md) 面向[天津大学本科《化工热力学》课程](https://www.icourse163.org/course/tju-1002579001)，按夏淑倩、马沛生、李永红主编的 **《化工热力学（第三版）》**（化学工业出版社，2023 年）编排。其他学校使用同一本教材的同学也可以按章复习。
 
 把题目或截图发给 AI，让它解释选项、推导公式、复核数值，或按章节陪你练习。
+
+**创始团队**
+
+- **[@wengzige](https://github.com/wengzige)**　负责 Skill 的整体设计与搭建。
+- **Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）**　提供部分习题材料。
+
+[参与改进](CONTRIBUTING.md) · [非商业使用与署名](LICENSE)
 
 **先试一道判断题**　“气体通过绝热节流阀，压力降低，温度一定降低吗？”
 
@@ -101,6 +106,8 @@ python3 resources/calc.py --request examples/flash.json
 
 分享改编版时可以使用下面的署名，并按实际情况补充贡献者和修改内容。
 
-> 基于 [@wengzige](https://github.com/wengzige) 创立的[《化工热力学学习助手》](https://github.com/wengzige/chemical-thermodynamics)改编。本版由 ______ 修改，主要改动为 ______。学习资料采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，代码许可随附。
+> 本版基于[《化工热力学学习助手》](https://github.com/wengzige/chemical-thermodynamics)改编。原项目创始团队中，[@wengzige](https://github.com/wengzige) 负责 Skill 的整体设计与搭建，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供部分习题材料。
+>
+> 本版由 ______ 修改，主要改动为 ______。学习资料采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，代码许可随附。
 
 [完整许可](LICENSE)仅覆盖项目有权授权的内容。教材与第三方资料的权利归各自权利人所有。

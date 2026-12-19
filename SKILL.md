@@ -8,7 +8,9 @@ description: >-
 
 # 化工热力学学习助手
 
-项目创始人 [@wengzige](https://github.com/wengzige) · [使用与署名条款](LICENSE) · [参与改进](CONTRIBUTING.md)
+**创始团队**　[@wengzige](https://github.com/wengzige) 负责 Skill 的整体设计与搭建，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供部分习题材料。
+
+[使用与署名条款](LICENSE) · [参与改进](CONTRIBUTING.md)
 
 按用户要求的详略和格式回答。普通概念题先给结论和关键理由。计算题交代采用的模型、必要条件和带单位的结果。使用下列相对路径时，以本文件所在目录为根目录。
 

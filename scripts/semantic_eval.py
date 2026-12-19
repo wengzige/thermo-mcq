@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-# Chemical Thermodynamics · Project founder: @wengzige (https://github.com/wengzige)
+# Chemical Thermodynamics · Founding team
+# Skill design and implementation: @wengzige
+# Contributed exercise materials: Jiahe Chen (@kiritokazuto-001)
 # SPDX-License-Identifier: LicenseRef-Chemical-Thermodynamics-NC-1.0 — see ../LICENSE
 """Export authored semantic variants and score externally supplied judgments; not a semantic solver."""
 import argparse, hashlib, json, random
