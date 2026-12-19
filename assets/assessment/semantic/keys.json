@@ -1,0 +1,242 @@
+{
+  "S01a": {
+    "verdict": "T",
+    "rationale": "平衡判据不提供动力学时间尺度。"
+  },
+  "S01b": {
+    "verdict": "T",
+    "rationale": "平衡判据不提供动力学时间尺度。"
+  },
+  "S01c": {
+    "verdict": "F",
+    "rationale": "平衡判据不提供动力学时间尺度。"
+  },
+  "S02a": {
+    "verdict": "T",
+    "rationale": "局部临界点判据不能推广至整条等温线。"
+  },
+  "S02b": {
+    "verdict": "T",
+    "rationale": "局部临界点判据不能推广至整条等温线。"
+  },
+  "S02c": {
+    "verdict": "F",
+    "rationale": "局部临界点判据不能推广至整条等温线。"
+  },
+  "S03a": {
+    "verdict": "T",
+    "rationale": "定义等价；单点 Z=1 不证明所有理想性质。"
+  },
+  "S03b": {
+    "verdict": "T",
+    "rationale": "定义等价；单点 Z=1 不证明所有理想性质。"
+  },
+  "S03c": {
+    "verdict": "F",
+    "rationale": "定义等价；单点 Z=1 不证明所有理想性质。"
+  },
+  "S04a": {
+    "verdict": "T",
+    "rationale": "根候选须经稳定性和逸度检验。"
+  },
+  "S04b": {
+    "verdict": "T",
+    "rationale": "根候选须经稳定性和逸度检验。"
+  },
+  "S04c": {
+    "verdict": "F",
+    "rationale": "根候选须经稳定性和逸度检验。"
+  },
+  "S05a": {
+    "verdict": "T",
+    "rationale": "理想气体焓只依赖温度；真实气体一般存在压力项。"
+  },
+  "S05b": {
+    "verdict": "T",
+    "rationale": "理想气体焓只依赖温度；真实气体一般存在压力项。"
+  },
+  "S05c": {
+    "verdict": "F",
+    "rationale": "理想气体焓只依赖温度；真实气体一般存在压力项。"
+  },
+  "S06a": {
+    "verdict": "T",
+    "rationale": "温差相同，温标原点不同。"
+  },
+  "S06b": {
+    "verdict": "T",
+    "rationale": "温差相同，温标原点不同。"
+  },
+  "S06c": {
+    "verdict": "F",
+    "rationale": "温差相同，温标原点不同。"
+  },
+  "S07a": {
+    "verdict": "F",
+    "rationale": "一般系统可向环境排熵；孤立系统熵不减。"
+  },
+  "S07b": {
+    "verdict": "F",
+    "rationale": "一般系统可向环境排熵；孤立系统熵不减。"
+  },
+  "S07c": {
+    "verdict": "T",
+    "rationale": "一般系统可向环境排熵；孤立系统熵不减。"
+  },
+  "S08a": {
+    "verdict": "T",
+    "rationale": "稳流能量式给等焓；通常不可逆。"
+  },
+  "S08b": {
+    "verdict": "T",
+    "rationale": "稳流能量式给等焓；通常不可逆。"
+  },
+  "S08c": {
+    "verdict": "F",
+    "rationale": "稳流能量式给等焓；通常不可逆。"
+  },
+  "S09a": {
+    "verdict": "T",
+    "rationale": "能量衡算 QH=QL+Win；COP 不是热效率。"
+  },
+  "S09b": {
+    "verdict": "T",
+    "rationale": "能量衡算 QH=QL+Win；COP 不是热效率。"
+  },
+  "S09c": {
+    "verdict": "F",
+    "rationale": "能量衡算 QH=QL+Win；COP 不是热效率。"
+  },
+  "S10a": {
+    "verdict": "T",
+    "rationale": "超额性质和混合性质基准不同。"
+  },
+  "S10b": {
+    "verdict": "T",
+    "rationale": "超额性质和混合性质基准不同。"
+  },
+  "S10c": {
+    "verdict": "F",
+    "rationale": "超额性质和混合性质基准不同。"
+  },
+  "S11a": {
+    "verdict": "T",
+    "rationale": "单点约束不决定整个函数。"
+  },
+  "S11b": {
+    "verdict": "T",
+    "rationale": "单点约束不决定整个函数。"
+  },
+  "S11c": {
+    "verdict": "F",
+    "rationale": "单点约束不决定整个函数。"
+  },
+  "S12a": {
+    "verdict": "T",
+    "rationale": "化学势相等不要求组成相同。"
+  },
+  "S12b": {
+    "verdict": "T",
+    "rationale": "化学势相等不要求组成相同。"
+  },
+  "S12c": {
+    "verdict": "F",
+    "rationale": "化学势相等不要求组成相同。"
+  },
+  "S13a": {
+    "verdict": "T",
+    "rationale": "模型估算有适用范围和误差。"
+  },
+  "S13b": {
+    "verdict": "T",
+    "rationale": "模型估算有适用范围和误差。"
+  },
+  "S13c": {
+    "verdict": "F",
+    "rationale": "模型估算有适用范围和误差。"
+  },
+  "S14a": {
+    "verdict": "T",
+    "rationale": "K 由标准 Gibbs 能及温度决定；组成另受压力及计量关系影响。"
+  },
+  "S14b": {
+    "verdict": "T",
+    "rationale": "K 由标准 Gibbs 能及温度决定；组成另受压力及计量关系影响。"
+  },
+  "S14c": {
+    "verdict": "F",
+    "rationale": "K 由标准 Gibbs 能及温度决定；组成另受压力及计量关系影响。"
+  },
+  "S15a": {
+    "verdict": "T",
+    "rationale": "比值方向不可颠倒。"
+  },
+  "S15b": {
+    "verdict": "T",
+    "rationale": "比值方向不可颠倒。"
+  },
+  "S15c": {
+    "verdict": "F",
+    "rationale": "比值方向不可颠倒。"
+  },
+  "S16a": {
+    "verdict": "T",
+    "rationale": "仍需基团及交互参数，适用范围有限。"
+  },
+  "S16b": {
+    "verdict": "T",
+    "rationale": "仍需基团及交互参数，适用范围有限。"
+  },
+  "S16c": {
+    "verdict": "F",
+    "rationale": "仍需基团及交互参数，适用范围有限。"
+  },
+  "S17a": {
+    "verdict": "T",
+    "rationale": "数值收敛不等于物理准确。"
+  },
+  "S17b": {
+    "verdict": "T",
+    "rationale": "数值收敛不等于物理准确。"
+  },
+  "S17c": {
+    "verdict": "F",
+    "rationale": "数值收敛不等于物理准确。"
+  },
+  "S18a": {
+    "verdict": "T",
+    "rationale": "教材第4章收入正，输出负。"
+  },
+  "S18b": {
+    "verdict": "T",
+    "rationale": "教材第4章收入正，输出负。"
+  },
+  "S18c": {
+    "verdict": "F",
+    "rationale": "教材第4章收入正，输出负。"
+  },
+  "U01": {
+    "verdict": "U",
+    "rationale": "μJT 可正可负，无法确定实际温变。"
+  },
+  "U02": {
+    "verdict": "U",
+    "rationale": "T、p 不决定两相分率。"
+  },
+  "U03": {
+    "verdict": "U",
+    "rationale": "缺 ΔG° 或 K，无法判断。"
+  },
+  "U04": {
+    "verdict": "U",
+    "rationale": "仅数值无法判定所用标准态。"
+  },
+  "U05": {
+    "verdict": "U",
+    "rationale": "温度比缺失，不能猜测。"
+  },
+  "U06": {
+    "verdict": "U",
+    "rationale": "缺操作条件和相平衡信息。"
+  }
+}

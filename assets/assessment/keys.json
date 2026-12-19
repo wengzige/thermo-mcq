@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "M01",
+    "rules": [
+      "C01-01",
+      "C01-02",
+      "C01-03"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "平衡组成是核心任务。",
+      "B": "热力学不提供动力学速率。",
+      "C": "经典方法依赖数据或关联。",
+      "D": "模型参数及数据仍需验证。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M02",
+    "rules": [
+      "C02-01",
+      "C06-02"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "沿普通汽液共存曲线T和p关联。",
+      "B": "纯物质两相F=1，汽相量不计入相律。",
+      "C": "两相共存的相分率随总焓。",
+      "D": "总体体积取决于相分率。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M03",
+    "rules": [
+      "C02-02",
+      "C02-06"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "FALSE",
+      "D": "TRUE"
+    },
+    "reason": {
+      "A": "还需逸度及稳定性判断。",
+      "B": "临界等温线拐点条件。",
+      "C": "相区和压力范围限制根。",
+      "D": "模型物理域V>b。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M04",
+    "rules": [
+      "C02-03",
+      "C02-04"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "单点pVT符合不保证其他性质。",
+      "B": "定义与EOS。",
+      "C": "B′=B/(RT)。",
+      "D": "截断适用气体低中密度。"
+    },
+    "selected": [
+      "B",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M05",
+    "rules": [
+      "C02-04"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "B=−1e−4 m³/mol，修正约−0.004009。",
+      "B": "负B使修正为负。",
+      "C": "Z<1。",
+      "D": "单位错误。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M06",
+    "rules": [
+      "C02-05",
+      "C02-08"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "温度修正含ω。",
+      "B": "真实Zc随物质而异。",
+      "C": "三参数原理。",
+      "D": "精度有适用性。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M07",
+    "rules": [
+      "C02-09"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "不能直接加。",
+      "B": "加权双重求和。",
+      "C": "2y1y2B12。",
+      "D": "拟临界是关联参数。"
+    },
+    "selected": [
+      "B",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M08",
+    "rules": [
+      "C03-01",
+      "C03-02"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "G自然变量T,p。",
+      "B": "压力项正。",
+      "C": "由G的混合偏导。",
+      "D": "Helmholtz关系为正。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M09",
+    "rules": [
+      "C03-03",
+      "C03-06"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "TRUE",
+      "C": "FALSE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "理想气体焓仅随T。",
+      "B": "理想气体内能仅随T。",
+      "C": "ΔS=−R ln2。",
+      "D": "Q是路径量，等温不推出绝热。"
+    },
+    "selected": [
+      "A",
+      "B"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M10",
+    "rules": [
+      "C03-04",
+      "C05-03"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "FALSE",
+      "D": "TRUE"
+    },
+    "reason": {
+      "A": "剩余以理想气体为基准。",
+      "B": "状态函数虚拟路径。",
+      "C": "比较基准不同。",
+      "D": "定义及低压极限。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M11",
+    "rules": [
+      "C03-05",
+      "C03-08"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "FALSE",
+      "D": "TRUE"
+    },
+    "reason": {
+      "A": "理想气体性质。",
+      "B": "一般需pVT偏导。",
+      "C": "一般焓有压力项，Cp可变。",
+      "D": "dH=Cp dT在dp=0。"
+    },
+    "selected": [
+      "A",
+      "D"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M12",
+    "rules": [
+      "C03-07",
+      "C03-09"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "质量干度(750−200)/(2400−200)=0.25。",
+      "B": "同一平衡状态的质量加权。",
+      "C": "平衡相变ΔH=TΔS。",
+      "D": "两相限定。"
+    },
+    "selected": [
+      "B",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M13",
+    "rules": [
+      "C04-01",
+      "C04-02"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "教材符号。",
+      "B": "焓已含pV。",
+      "C": "状态回到初态。",
+      "D": "需要第二定律。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M14",
+    "rules": [
+      "C04-03",
+      "C04-04"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "可向环境排熵。",
+      "B": "Sgen>0。",
+      "C": "无熵交换且无熵产。",
+      "D": "熵流可抵消熵产。"
+    },
+    "selected": [
+      "B",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M15",
+    "rules": [
+      "C04-05"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "100−80。",
+      "B": "耗功效率为理想功/实际功。",
+      "C": "80/100。",
+      "D": "得功正。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M16",
+    "rules": [
+      "C04-05",
+      "C04-06"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "FALSE",
+      "D": "TRUE"
+    },
+    "reason": {
+      "A": "不可逆可毁灭有效能。",
+      "B": "Gouy–Stodola关系。",
+      "C": "依赖参考环境。",
+      "D": "Carnot因子为零。"
+    },
+    "selected": [
+      "B",
+      "D"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M17",
+    "rules": [
+      "C04-07",
+      "C04-08",
+      "C04-09"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "稳流能量平衡。",
+      "B": "μJT可能为负。",
+      "C": "H只随T。",
+      "D": "焓转动能。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M18",
+    "rules": [
+      "C04-07"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "冷却使压缩功减小。",
+      "B": "升压需输入功。",
+      "C": "对总压缩功优化。",
+      "D": "超出假设。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M19",
+    "rules": [
+      "C04-10",
+      "C04-11"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "300/(400−300)。",
+      "B": "400/(400−300)=4。",
+      "C": "COP_HP=COP_R+1。",
+      "D": "COP不是热功效率。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M20",
+    "rules": [
+      "C04-10",
+      "C04-12"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "基本设备。",
+      "B": "节流通常无轴功。",
+      "C": "膨胀回收功和额外冷量。",
+      "D": "状态点与条件重要。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M21",
+    "rules": [
+      "C05-01",
+      "C05-02"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "偏摩尔定义。",
+      "B": "一般随组成变。",
+      "C": "Euler关系。",
+      "D": "只约束加权微分和。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M22",
+    "rules": [
+      "C05-02"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "TRUE"
+    },
+    "reason": {
+      "A": "直接代入。",
+      "B": "Mbar1=M+(1−x1)dM/dx1。",
+      "C": "M−x1×2。",
+      "D": "10.25+0.75×2。"
+    },
+    "selected": [
+      "A",
+      "C",
+      "D"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M23",
+    "rules": [
+      "C05-03",
+      "C05-05"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "TRUE",
+      "D": "TRUE"
+    },
+    "reason": {
+      "A": "理想混合熵为正。",
+      "B": "RTΣxi lnxi<0。",
+      "C": "LR理想混合模型。",
+      "D": "相对于理想混合物。"
+    },
+    "selected": [
+      "B",
+      "C",
+      "D"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M24",
+    "rules": [
+      "C05-04",
+      "C05-05"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "必须乘y1。",
+      "B": "0.4×0.8×200。",
+      "C": "定义。",
+      "D": "逸度系数基于理想气体，不是理想溶液判断。"
+    },
+    "selected": [
+      "B",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M25",
+    "rules": [
+      "C05-05",
+      "C05-06"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "纯组分基准。",
+      "B": "归一化在xi趋近0。",
+      "C": "物理状态不变。",
+      "D": "不可凝组分需另选基准。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M26",
+    "rules": [
+      "C05-07",
+      "C06-07"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "2×0.5×0.5。",
+      "B": "lnγ=0.5而γ=e^0.5。",
+      "C": "Margules关系。",
+      "D": "相等不等于1。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M27",
+    "rules": [
+      "C06-01",
+      "C06-02"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "TRUE",
+      "C": "FALSE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "热平衡。",
+      "B": "机械平衡。",
+      "C": "平衡要求同组分跨相相等。",
+      "D": "逸度相等而非组成相等。"
+    },
+    "selected": [
+      "A",
+      "B"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M28",
+    "rules": [
+      "C06-02",
+      "C08-07"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "TRUE"
+    },
+    "reason": {
+      "A": "1−2+2。",
+      "B": "2−2+2=2。",
+      "C": "2−3+2。",
+      "D": "教材8.3.2共沸限制。"
+    },
+    "selected": [
+      "A",
+      "C",
+      "D"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M29",
+    "rules": [
+      "C06-03",
+      "C05-06"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "FALSE",
+      "D": "TRUE"
+    },
+    "reason": {
+      "A": "液相非理想独立。",
+      "B": "φ–φ法。",
+      "C": "忽略多种修正不适用。",
+      "D": "活度依赖基准。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M30",
+    "rules": [
+      "C06-04"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "Σxi psat。",
+      "B": "y1=100/150。",
+      "C": "Raoult。",
+      "D": "露点压力133.333 kPa。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M31",
+    "rules": [
+      "C06-05"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "x=y。",
+      "B": "共沸不是临界。",
+      "C": "挥发度差在共沸处消失。",
+      "D": "范围错误。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M32",
+    "rules": [
+      "C06-06"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "RR在β=0为正。",
+      "B": "代入分子分母相消。",
+      "C": "物料衡算和K定义。",
+      "D": "尚需物理模型稳定性检查。"
+    },
+    "selected": [
+      "B",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M33",
+    "rules": [
+      "C06-07",
+      "C06-08"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "仍可有更低两相G。",
+      "B": "一致性不是精度保证。",
+      "C": "逸度相等及守恒。",
+      "D": "取决于两相比例。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M34",
+    "rules": [
+      "C06-09",
+      "C06-10"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "Henry定义。",
+      "B": "溶质分压决定近似溶解度。",
+      "C": "正比例。",
+      "D": "有浓度式、摩尔分数式、无量纲等。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M35",
+    "rules": [
+      "C07-01",
+      "C07-02",
+      "C07-03"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "一查二审。",
+      "B": "估算和测量不同。",
+      "C": "依赖参数。",
+      "D": "结构和相互作用影响性质。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M36",
+    "rules": [
+      "C07-04",
+      "C07-05"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "纯物质两相平衡自由度。",
+      "B": "总压与分压及饱和压不同。",
+      "C": "经验系数依单位。",
+      "D": "高密度效应。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M37",
+    "rules": [
+      "C08-01",
+      "C08-02"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "Hess定律。",
+      "B": "符号反转。",
+      "C": "反应进度定义随方程变化。",
+      "D": "需显热相态等。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M38",
+    "rules": [
+      "C08-03",
+      "C08-04"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "RT ln(Qr/K)<0。",
+      "B": "Qr不等于K。",
+      "C": "实际ΔrG为负。",
+      "D": "实际状态还取决于Qr。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M39",
+    "rules": [
+      "C08-04",
+      "C08-05"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "van't Hoff导数负。",
+      "B": "催化不改变平衡常数。",
+      "C": "反应G变号。",
+      "D": "K仅随T。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M40",
+    "rules": [
+      "C08-06",
+      "C08-04"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "向A。",
+      "B": "K固定T不变。",
+      "C": "反应商含总压。",
+      "D": "分压变化不同。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M41",
+    "rules": [
+      "C08-07",
+      "C08-08"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "计量线性相关。",
+      "B": "由秩决定。",
+      "C": "可行域。",
+      "D": "需全局稳定性。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M42",
+    "rules": [
+      "C09-02",
+      "C09-03"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "定义co/cw。",
+      "B": "比值方向相反。",
+      "C": "常用对数。",
+      "D": "需平衡。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M43",
+    "rules": [
+      "C09-03",
+      "C09-04"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "定义。",
+      "B": "定义与量纲不同。",
+      "C": "非线性。",
+      "D": "单位与有机碳基准重要。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M44",
+    "rules": [
+      "C10-01",
+      "C10-02",
+      "C10-03"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "基团贡献思想。",
+      "B": "基团参数由实验关联。",
+      "C": "模型结构。",
+      "D": "完全不同的概念。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M45",
+    "rules": [
+      "C11-01",
+      "C11-02",
+      "C11-03"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "软件实施模型。",
+      "B": "收敛不等于物理/规范验收。",
+      "C": "不同学科作用。",
+      "D": "无运行证据。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M46",
+    "rules": [
+      "C03-03",
+      "C03-06"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "理想焓仅依T。",
+      "B": "不能，熵与压力有关。",
+      "C": "理想U仅依T。",
+      "D": "路径量。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M47",
+    "rules": [
+      "C06-09"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "UNRESOLVED",
+      "C": "FALSE",
+      "D": "TRUE"
+    },
+    "reason": {
+      "A": "可写关系。",
+      "B": "缺Henry数值，不能确定。",
+      "C": "缺参不能臆造。",
+      "D": "缺数据。"
+    },
+    "selected": [
+      "A",
+      "D"
+    ],
+    "unresolved": [
+      "B"
+    ]
+  },
+  {
+    "id": "M48",
+    "rules": [
+      "C04-09"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "UNRESOLVED",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "μJT可为负。",
+      "B": "缺μJT符号。",
+      "C": "dT=μJT dp。",
+      "D": "真实H依赖p与T。"
+    },
+    "selected": [
+      "A",
+      "D"
+    ],
+    "unresolved": [
+      "B"
+    ]
+  },
+  {
+    "id": "M49",
+    "rules": [
+      "C02-03",
+      "C03-03"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "TRUE",
+      "C": "TRUE",
+      "D": "TRUE"
+    },
+    "reason": {
+      "A": "EOS。",
+      "B": "理想气体。",
+      "C": "理想气体。",
+      "D": "ΔS=−Rln(p2/p1)。"
+    },
+    "selected": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M50",
+    "rules": [
+      "C04-03",
+      "C04-04"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "TRUE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "绝热定义。",
+      "B": "可逆定义。",
+      "C": "熵平衡。",
+      "D": "绝热不排除功。"
+    },
+    "selected": [
+      "D"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M51",
+    "rules": [
+      "C08-05"
+    ],
+    "truth": {
+      "A": "FALSE",
+      "B": "TRUE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "K应乘幂非线性求和。",
+      "B": "2×3²。",
+      "C": "倒数。",
+      "D": "lnK线性而K不线性。"
+    },
+    "selected": [
+      "B",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M52",
+    "rules": [
+      "C05-07",
+      "C06-03"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "γ可大于1。",
+      "B": "气相理想不推出液相理想。",
+      "C": "合取均成立。",
+      "D": "①成立。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M53",
+    "rules": [
+      "C06-03",
+      "C06-04"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "TRUE",
+      "C": "FALSE",
+      "D": "TRUE",
+      "E": "FALSE"
+    },
+    "reason": {
+      "A": "Raoult特例条件充分。",
+      "B": "归一。",
+      "C": "露点用倒数加权。",
+      "D": "两相各自摩尔分数归一。",
+      "E": "需物料衡算。"
+    },
+    "selected": [
+      "A",
+      "B",
+      "D"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M54",
+    "rules": [
+      "C05-06",
+      "C08-04"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "无量纲比值。",
+      "B": "教材明确固定标准压力与体系压力不同。",
+      "C": "定义依反应标准态。",
+      "D": "基准不同需换算。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  },
+  {
+    "id": "M55",
+    "rules": [
+      "C03-06",
+      "C04-11"
+    ],
+    "truth": {
+      "A": "TRUE",
+      "B": "FALSE",
+      "C": "TRUE",
+      "D": "FALSE"
+    },
+    "reason": {
+      "A": "温差相等。",
+      "B": "比值须绝对温标。",
+      "C": "Pa·m³=J。",
+      "D": "绝对温标。"
+    },
+    "selected": [
+      "A",
+      "C"
+    ],
+    "unresolved": []
+  }
+]

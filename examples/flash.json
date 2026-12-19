@@ -1,0 +1,9 @@
+{
+  "operation": "flash",
+  "inputs": {
+    "z": [0.5, 0.5],
+    "K": [2.0, 0.5]
+  },
+  "basis_confirmed": true,
+  "applicability_confirmed": true
+}

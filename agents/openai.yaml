@@ -1,0 +1,3 @@
+interface:
+  display_name: "化工热力学学习助手"
+  short_description: "面向天津大学《化工热力学》课程，按夏淑倩等主编的第三版教材讲解概念、推导公式与复核计算"

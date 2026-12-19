@@ -1,0 +1,1500 @@
+[
+  {
+    "id": "M01",
+    "chapters": [
+      1
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "下列关于化工热力学研究内容的说法，选出成立的项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "可为给定条件下的平衡组成提供理论计算依据。"
+      },
+      {
+        "label": "B",
+        "text": "仅由热力学可行性即可确定反应达到平衡所需时间。"
+      },
+      {
+        "label": "C",
+        "text": "宏观经典热力学计算通常需要物性数据和模型。"
+      },
+      {
+        "label": "D",
+        "text": "分子热力学的出现已经使所有实验物性测定失去意义。"
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "chapters": [
+      2,
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "某纯物质处于普通汽液两相平衡，下列说法成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "改变温度会改变对应的饱和压力。"
+      },
+      {
+        "label": "B",
+        "text": "温度、压力、汽相质量分率都是独立的相律强度自由度。"
+      },
+      {
+        "label": "C",
+        "text": "在给定饱和温度下，可通过改变总焓而改变相分率。"
+      },
+      {
+        "label": "D",
+        "text": "两相混合物的总体摩尔体积必须等于饱和汽相摩尔体积。"
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "chapters": [
+      2
+    ],
+    "target": "false",
+    "kind": "multiple",
+    "stem": "对纯物质的临界等温线与立方EOS，选出不成立的项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "凡EOS出现三个实根，真实系统就必然处于汽液平衡。"
+      },
+      {
+        "label": "B",
+        "text": "临界点处临界等温线的一、二阶体积偏导为零。"
+      },
+      {
+        "label": "C",
+        "text": "所有低于临界温度的等温状态都具有三个物理体积根。"
+      },
+      {
+        "label": "D",
+        "text": "筛选候选根时需要排除小于或等于排除体积参数b的根。"
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "chapters": [
+      2
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "定温比较理想气体模型和截断维里模型，下列成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "有限压力下Z=1足以证明所有热力学性质都等于理想气体。"
+      },
+      {
+        "label": "B",
+        "text": "理想气体Z为1。"
+      },
+      {
+        "label": "C",
+        "text": "压力型二阶维里系数B′与体积型B的单位不同。"
+      },
+      {
+        "label": "D",
+        "text": "二阶截断维里模型对普通高密度液体普遍可靠。"
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "chapters": [
+      2
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "压力型二阶截断维里Z=1+Bp/(RT)，T=300 K，p=100 kPa，B=−100 cm³/mol，R=8.314 J/(mol·K)。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "Z约0.9960。"
+      },
+      {
+        "label": "B",
+        "text": "Z约1.0040。"
+      },
+      {
+        "label": "C",
+        "text": "该状态下模型给出的V略小于同温同压理想气体的V。"
+      },
+      {
+        "label": "D",
+        "text": "把−100直接代入以Pa、m³、J为单位的公式无需换算。"
+      }
+    ]
+  },
+  {
+    "id": "M06",
+    "chapters": [
+      2
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "比较立方型状态方程和对比态法，选出成立的项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "PR与RKS通常需输入偏心因子。"
+      },
+      {
+        "label": "B",
+        "text": "所有流体具有完全相同的真实临界压缩因子。"
+      },
+      {
+        "label": "C",
+        "text": "Pitzer三参数关联以偏心因子补充对比温度和对比压力。"
+      },
+      {
+        "label": "D",
+        "text": "只要PR较RK出现得晚，其在任何物系的任何性质计算都必然更精确。"
+      }
+    ]
+  },
+  {
+    "id": "M07",
+    "chapters": [
+      2
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "气相二元混合物，y1=y2=0.5，B11=−100，B22=−300，B12=B21=−200（单位cm³/mol）。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "Bmix等于B11+B22。"
+      },
+      {
+        "label": "B",
+        "text": "Bmix=−200 cm³/mol。"
+      },
+      {
+        "label": "C",
+        "text": "计算中异种组元交叉项贡献−100 cm³/mol。"
+      },
+      {
+        "label": "D",
+        "text": "混合规则估算的拟临界值必为真实混合物临界性质。"
+      }
+    ]
+  },
+  {
+    "id": "M08",
+    "chapters": [
+      3
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "定组成简单可压缩平衡体系，以下微分关系成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "dG=−S dT+V dp。"
+      },
+      {
+        "label": "B",
+        "text": "dH=T dS−V dp。"
+      },
+      {
+        "label": "C",
+        "text": "(∂S/∂p)_T=−(∂V/∂T)_p。"
+      },
+      {
+        "label": "D",
+        "text": "(∂S/∂V)_T=−(∂p/∂T)_V。"
+      }
+    ]
+  },
+  {
+    "id": "M09",
+    "chapters": [
+      3
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "1 mol理想气体从同温T、p1压缩到p2=2p1。只考虑两个平衡端态，以下成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "ΔH=0。"
+      },
+      {
+        "label": "B",
+        "text": "ΔU=0。"
+      },
+      {
+        "label": "C",
+        "text": "ΔS=0。"
+      },
+      {
+        "label": "D",
+        "text": "无论过程如何，热交换一定为零。"
+      }
+    ]
+  },
+  {
+    "id": "M10",
+    "chapters": [
+      3,
+      5
+    ],
+    "target": "false",
+    "kind": "multiple",
+    "stem": "关于剩余性质与超额性质，选择不成立的说法。",
+    "options": [
+      {
+        "label": "A",
+        "text": "剩余性质总以同温同压理想混合物作比较基准。"
+      },
+      {
+        "label": "B",
+        "text": "计算真实气体两个状态的焓差可用理想焓差加两个端态剩余焓之差。"
+      },
+      {
+        "label": "C",
+        "text": "任何混合物的超额性质与剩余性质必相等。"
+      },
+      {
+        "label": "D",
+        "text": "在气相低压理想极限、同一基准下，常用剩余性质趋向零。"
+      }
+    ]
+  },
+  {
+    "id": "M11",
+    "chapters": [
+      3
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于热容与焓变，以下成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "理想气体Cp−Cv=R（摩尔基准）。"
+      },
+      {
+        "label": "B",
+        "text": "任意真实液体Cp−Cv都等于R。"
+      },
+      {
+        "label": "C",
+        "text": "对所有真实气体，ΔH必等于常数Cp乘温差，且与压力变化无关。"
+      },
+      {
+        "label": "D",
+        "text": "定压下单相定组成流体可用对应Cp积分求焓差。"
+      }
+    ]
+  },
+  {
+    "id": "M12",
+    "chapters": [
+      3
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "纯物质饱和两相平衡，质量比焓hl=200、hv=2400 kJ/kg，混合物h=750 kJ/kg。下列成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "干度为0.75。"
+      },
+      {
+        "label": "B",
+        "text": "质量干度为0.25。"
+      },
+      {
+        "label": "C",
+        "text": "平衡汽化熵等于汽化焓除以相变绝对温度（同基准）。"
+      },
+      {
+        "label": "D",
+        "text": "同一插值公式可无条件用于过热单相蒸汽。"
+      }
+    ]
+  },
+  {
+    "id": "M13",
+    "chapters": [
+      4
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "按本教材得热、得功为正的约定，关于第一定律选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "体系对外输出的功记为负。"
+      },
+      {
+        "label": "B",
+        "text": "在稳流轴功衡算中已经使用焓，还必须再把同一流动功重复计入轴功。"
+      },
+      {
+        "label": "C",
+        "text": "完整循环的体系状态函数变化为零。"
+      },
+      {
+        "label": "D",
+        "text": "第一定律可单独判断某个满足守恒的过程是否自发。"
+      }
+    ]
+  },
+  {
+    "id": "M14",
+    "chapters": [
+      4
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "下列关于熵的说法成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "任何实际过程的系统熵变均大于零。"
+      },
+      {
+        "label": "B",
+        "text": "不可逆过程产生熵。"
+      },
+      {
+        "label": "C",
+        "text": "闭口绝热可逆过程的系统熵变为零。"
+      },
+      {
+        "label": "D",
+        "text": "只要系统发生等熵过程，就必然同时绝热且可逆。"
+      }
+    ]
+  },
+  {
+    "id": "M15",
+    "chapters": [
+      4
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "教材功号约定下，某耗功过程理想功+80、实际功+100 kJ/kg，同环境同端态并满足理想功比较条件。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "损失功为20 kJ/kg。"
+      },
+      {
+        "label": "B",
+        "text": "热力学效率为125%。"
+      },
+      {
+        "label": "C",
+        "text": "热力学效率为80%。"
+      },
+      {
+        "label": "D",
+        "text": "过程实际耗功应按教材记为−100 kJ/kg。"
+      }
+    ]
+  },
+  {
+    "id": "M16",
+    "chapters": [
+      4
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于有效能和损失功，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "能量守恒要求实际过程中有效能也无损失。"
+      },
+      {
+        "label": "B",
+        "text": "环境温度一定时，不可逆造成的损失功与总熵产生有关。"
+      },
+      {
+        "label": "C",
+        "text": "可以不指定环境参考态就唯一计算任何流动物理有效能。"
+      },
+      {
+        "label": "D",
+        "text": "与环境同温的恒温热源热量相对于该环境的热有效能为零。"
+      }
+    ]
+  },
+  {
+    "id": "M17",
+    "chapters": [
+      4
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "比较压缩、透平、节流及喷管，在题目所述理想化条件下选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "绝热稳流无轴功、动势能可忽略的节流过程等焓。"
+      },
+      {
+        "label": "B",
+        "text": "任何真实气体节流降压均一定降温。"
+      },
+      {
+        "label": "C",
+        "text": "理想气体等焓节流前后温度相同。"
+      },
+      {
+        "label": "D",
+        "text": "绝热喷管中焓必不变，即使出口动能增加。"
+      }
+    ]
+  },
+  {
+    "id": "M18",
+    "chapters": [
+      4
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "同一理想气体、相同入口状态与升压比，比较可逆等温压缩、可逆绝热压缩。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "可逆等温压缩所需功较小（压比大于1）。"
+      },
+      {
+        "label": "B",
+        "text": "可逆绝热压缩无需功输入。"
+      },
+      {
+        "label": "C",
+        "text": "在理想多级完全中冷、各级特性相同等条件下等压比最优。"
+      },
+      {
+        "label": "D",
+        "text": "现实中所有多级压缩机不考虑效率与压降也必应等压比。"
+      }
+    ]
+  },
+  {
+    "id": "M19",
+    "chapters": [
+      4
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "有一台在300 K与400 K两恒温热源间工作的可逆制冷机。以下成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "制冷COP为3。"
+      },
+      {
+        "label": "B",
+        "text": "热泵COP为2。"
+      },
+      {
+        "label": "C",
+        "text": "同一逆循环的热泵COP为4。"
+      },
+      {
+        "label": "D",
+        "text": "制冷COP大于1必违反第一定律。"
+      }
+    ]
+  },
+  {
+    "id": "M20",
+    "chapters": [
+      4
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于化工常见循环和设备，下列成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "基本Rankine循环包含泵、锅炉、透平及冷凝器。"
+      },
+      {
+        "label": "B",
+        "text": "蒸气压缩制冷循环的普通节流阀负责对外输出轴功。"
+      },
+      {
+        "label": "C",
+        "text": "Claude循环采用做功膨胀机，区别于基本Linde循环。"
+      },
+      {
+        "label": "D",
+        "text": "循环实际效果只由设备名称决定，与物性和工况无关。"
+      }
+    ]
+  },
+  {
+    "id": "M21",
+    "chapters": [
+      5
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "定温定压二元均相溶液，关于偏摩尔性质下列成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "偏摩尔量是总量对该组元物质的量的偏导，保持其他组元的量不变。"
+      },
+      {
+        "label": "B",
+        "text": "偏摩尔量总等于该组元同温同压纯物质摩尔性质。"
+      },
+      {
+        "label": "C",
+        "text": "摩尔性质可由各偏摩尔量按摩尔分数加权得到。"
+      },
+      {
+        "label": "D",
+        "text": "Gibbs–Duhem方程要求每个组分的偏摩尔性质各自不随组成改变。"
+      }
+    ]
+  },
+  {
+    "id": "M22",
+    "chapters": [
+      5
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "二元溶液在定T,p下，M=10+4x1²（单位一致），x1=0.25。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "M=10.25。"
+      },
+      {
+        "label": "B",
+        "text": "Mbar1=10.25。"
+      },
+      {
+        "label": "C",
+        "text": "Mbar2=9.75。"
+      },
+      {
+        "label": "D",
+        "text": "Mbar1=11.75。"
+      }
+    ]
+  },
+  {
+    "id": "M23",
+    "chapters": [
+      5
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "对于Lewis–Randall理想二元混合物，在固定T,p下由纯组分混合且0<x1<1，下列成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "混合熵为零。"
+      },
+      {
+        "label": "B",
+        "text": "混合Gibbs自由能变化为负。"
+      },
+      {
+        "label": "C",
+        "text": "混合焓和混合体积变化为零。"
+      },
+      {
+        "label": "D",
+        "text": "各超额性质为零。"
+      }
+    ]
+  },
+  {
+    "id": "M24",
+    "chapters": [
+      5
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "某气相混合物p=200 kPa，y1=0.4，组元1逸度系数0.8。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "组元1逸度是160 kPa。"
+      },
+      {
+        "label": "B",
+        "text": "组元1逸度为64 kPa。"
+      },
+      {
+        "label": "C",
+        "text": "逸度具有压力单位而逸度系数无量纲。"
+      },
+      {
+        "label": "D",
+        "text": "组元1逸度系数小于1证明整个混合物在所有状态均非理想溶液。"
+      }
+    ]
+  },
+  {
+    "id": "M25",
+    "chapters": [
+      5
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于溶液标准态和活度系数，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "对称LR归一化下，xi趋近1时γi趋近1。"
+      },
+      {
+        "label": "B",
+        "text": "Henry基准下稀溶质的γi*在xi趋近1时必为1。"
+      },
+      {
+        "label": "C",
+        "text": "更改标准态会改变活度和活度系数，但同一实际状态的组元逸度不变。"
+      },
+      {
+        "label": "D",
+        "text": "任何溶质高于其临界温度时仍可无条件用纯液体饱和蒸气压作标准态。"
+      }
+    ]
+  },
+  {
+    "id": "M26",
+    "chapters": [
+      5,
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "对称标准态的二元单参数Margules模型，GE/(RT)=2x1x2，在x1=x2=0.5时。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "GE/(RT)=0.5。"
+      },
+      {
+        "label": "B",
+        "text": "γ1=γ2=0.5。"
+      },
+      {
+        "label": "C",
+        "text": "lnγ1=lnγ2=0.5。"
+      },
+      {
+        "label": "D",
+        "text": "因为γ1=γ2，所以二元溶液全浓度范围一定理想。"
+      }
+    ]
+  },
+  {
+    "id": "M27",
+    "chapters": [
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "普通非反应多相体系达到热力学平衡时，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "各相温度相等。"
+      },
+      {
+        "label": "B",
+        "text": "在教材宏观忽略界面曲率等条件下各相压力相等。"
+      },
+      {
+        "label": "C",
+        "text": "不同组分之间的化学势必须彼此相等。"
+      },
+      {
+        "label": "D",
+        "text": "每一组分在各相的摩尔分数必相等。"
+      }
+    ]
+  },
+  {
+    "id": "M28",
+    "chapters": [
+      6,
+      8
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "下列相律判断成立的是（未额外固定T或p；普通宏观平衡）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "非反应纯物质汽液共存F=1。"
+      },
+      {
+        "label": "B",
+        "text": "互溶二元非反应VLE一般F=1。"
+      },
+      {
+        "label": "C",
+        "text": "二元三相VLLE一般F=1。"
+      },
+      {
+        "label": "D",
+        "text": "二元非反应共沸VLE额外有一个独立约束，F=1。"
+      }
+    ]
+  },
+  {
+    "id": "M29",
+    "chapters": [
+      5,
+      6
+    ],
+    "target": "false",
+    "kind": "multiple",
+    "stem": "关于VLE模型，选出错误项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "低压汽相近似理想即必然有液相γi=1。"
+      },
+      {
+        "label": "B",
+        "text": "EOS法须选择能描述两相的EOS和混合规则。"
+      },
+      {
+        "label": "C",
+        "text": "任何高压且强非理想体系直接用Raoult定律都能精确计算。"
+      },
+      {
+        "label": "D",
+        "text": "使用活度系数法须明确液相标准态。"
+      }
+    ]
+  },
+  {
+    "id": "M30",
+    "chapters": [
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "理想二元VLE，给定T下psat1=200 kPa、psat2=100 kPa。若液相x1=0.5，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "泡点压力150 kPa。"
+      },
+      {
+        "label": "B",
+        "text": "泡点初生汽相y1=0.5。"
+      },
+      {
+        "label": "C",
+        "text": "泡点初生汽相y1=2/3。"
+      },
+      {
+        "label": "D",
+        "text": "对同温同组成的汽相y1=0.5，露点压力也为150 kPa。"
+      }
+    ]
+  },
+  {
+    "id": "M31",
+    "chapters": [
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于二元非纯共沸混合物，在题设共沸压力下选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "共沸状态下共存汽、液两相组成相等。"
+      },
+      {
+        "label": "B",
+        "text": "达到共沸即证明系统处于纯流体临界点。"
+      },
+      {
+        "label": "C",
+        "text": "普通平衡精馏在该压力下不能跨越该共沸点。"
+      },
+      {
+        "label": "D",
+        "text": "一个压力下存在共沸意味着任何其他分离方法和压力都无法分离。"
+      }
+    ]
+  },
+  {
+    "id": "M32",
+    "chapters": [
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "等温等压闪蒸的固定K代数计算中，z1=z2=0.5，K1=2,K2=0.5。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "汽化分率β=0。"
+      },
+      {
+        "label": "B",
+        "text": "RR内部根β=0.5。"
+      },
+      {
+        "label": "C",
+        "text": "该根对应x1=1/3、y1=2/3。"
+      },
+      {
+        "label": "D",
+        "text": "单凭RR残差为零即足以证明实际物系的全局稳定性。"
+      }
+    ]
+  },
+  {
+    "id": "M33",
+    "chapters": [
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于相稳定性和数据一致性，下列成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "二元液相的局部正Gibbs曲率不自动证明全局稳定。"
+      },
+      {
+        "label": "B",
+        "text": "VLE一致性检验通过即证明所有测量点没有误差。"
+      },
+      {
+        "label": "C",
+        "text": "稳定的两液相组成可用相平衡条件与整体物料衡算求解。"
+      },
+      {
+        "label": "D",
+        "text": "三元LLE连结线的中点总为任意两相物料体系的总体组成。"
+      }
+    ]
+  },
+  {
+    "id": "M34",
+    "chapters": [
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "在气相理想、溶质无限稀释附近、固定T且Henry常数kH按pi/xi定义的条件下，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "xi≈pi/kH。"
+      },
+      {
+        "label": "B",
+        "text": "只要总压翻倍，即使溶质分压不变，xi也必翻倍。"
+      },
+      {
+        "label": "C",
+        "text": "相同kH下提高溶质分压会提高xi（仍在近似域内）。"
+      },
+      {
+        "label": "D",
+        "text": "所有以Henry常数命名的参数均具有相同量纲。"
+      }
+    ]
+  },
+  {
+    "id": "M35",
+    "chapters": [
+      7
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于化工物性数据，下列成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "有可靠且与目标条件相符的实验值时优先使用。"
+      },
+      {
+        "label": "B",
+        "text": "基团法估算数据可直接标注为实测。"
+      },
+      {
+        "label": "C",
+        "text": "缺少临界参数时对应的对比态关联可能无法直接使用。"
+      },
+      {
+        "label": "D",
+        "text": "所有异构体的物性必因基团总数相同而相同。"
+      }
+    ]
+  },
+  {
+    "id": "M36",
+    "chapters": [
+      7
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于蒸气压和气体黏度，下列成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "纯物质普通饱和曲线上的饱和蒸气压由温度决定。"
+      },
+      {
+        "label": "B",
+        "text": "任意混合物的系统总压都等于每个组分的纯物质饱和蒸气压。"
+      },
+      {
+        "label": "C",
+        "text": "使用Antoine式须核常数配套的温标和压力单位。"
+      },
+      {
+        "label": "D",
+        "text": "任何气体任意压力下黏度严格只随温度改变。"
+      }
+    ]
+  },
+  {
+    "id": "M37",
+    "chapters": [
+      8
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于标准反应热，选择成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "按产物为正、反应物为负的ν求ΣνΔfH°。"
+      },
+      {
+        "label": "B",
+        "text": "将反应方程反向书写，标准反应焓数值和符号都不变。"
+      },
+      {
+        "label": "C",
+        "text": "反应方程整体乘2时，每摩尔该反应的标准反应焓乘2。"
+      },
+      {
+        "label": "D",
+        "text": "工业反应器热效应总等于298 K标准反应焓，无需考虑实际进出料。"
+      }
+    ]
+  },
+  {
+    "id": "M38",
+    "chapters": [
+      8
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "某反应在给定T下K=10，实际反应商Qr=0.1，恒温恒压且处于可行内部状态。以下成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "ΔrG<0。"
+      },
+      {
+        "label": "B",
+        "text": "体系已达到化学平衡。"
+      },
+      {
+        "label": "C",
+        "text": "正向反应在热力学上有驱动力。"
+      },
+      {
+        "label": "D",
+        "text": "ΔrG°的符号本身就能判断任意组成时的自发方向。"
+      }
+    ]
+  },
+  {
+    "id": "M39",
+    "chapters": [
+      8
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "在固定标准态下，对于某反应在所讨论温区内ΔrH°<0，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "升温使该反应的K减小。"
+      },
+      {
+        "label": "B",
+        "text": "降低催化剂用量必使K变小。"
+      },
+      {
+        "label": "C",
+        "text": "将反应逆向书写，新K=1/K。"
+      },
+      {
+        "label": "D",
+        "text": "改变总压会改变该固定标准态下、同T同反应式的热力学K。"
+      }
+    ]
+  },
+  {
+    "id": "M40",
+    "chapters": [
+      8
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "对理想气体单一反应A(g)↔2B(g)，恒温、固定进料、无其他相及反应。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "提高总压使平衡倾向气体物质的量减少方向。"
+      },
+      {
+        "label": "B",
+        "text": "提高总压使热力学K随之减小。"
+      },
+      {
+        "label": "C",
+        "text": "平衡组成可能因总压改变。"
+      },
+      {
+        "label": "D",
+        "text": "无论定容还是定压添加惰性气体，效果必完全相同。"
+      }
+    ]
+  },
+  {
+    "id": "M41",
+    "chapters": [
+      8
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "对于复杂反应平衡，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "一条反应若为其他反应的线性组合，则不是新独立反应。"
+      },
+      {
+        "label": "B",
+        "text": "可写出的反应越多，独立反应数必越大。"
+      },
+      {
+        "label": "C",
+        "text": "Gibbs最小化需要满足元素守恒及非负物料约束。"
+      },
+      {
+        "label": "D",
+        "text": "求得任意驻点就保证真实多相全局平衡。"
+      }
+    ]
+  },
+  {
+    "id": "M42",
+    "chapters": [
+      9
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "某物质在相同单位浓度基准下，达到辛醇/水分配平衡后co=0.004 mol/L,cw=0.001 mol/L。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "Kow=4。"
+      },
+      {
+        "label": "B",
+        "text": "Kow=0.25。"
+      },
+      {
+        "label": "C",
+        "text": "log10(Kow)约0.6021。"
+      },
+      {
+        "label": "D",
+        "text": "即使未达到分配平衡，也必可用两相任意瞬间浓度比当作平衡Kow。"
+      }
+    ]
+  },
+  {
+    "id": "M43",
+    "chapters": [
+      9
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于环境热力学分配参数，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "Kaw=cg/cw采用同一摩尔浓度单位时无量纲。"
+      },
+      {
+        "label": "B",
+        "text": "Kaw必与有压力量纲的pi/xi数值相同。"
+      },
+      {
+        "label": "C",
+        "text": "非线性吸附等温线的分配比cs/cw可随浓度改变。"
+      },
+      {
+        "label": "D",
+        "text": "任何土壤Kd和Koc都无需知道所采用的质量基准。"
+      }
+    ]
+  },
+  {
+    "id": "M44",
+    "chapters": [
+      10
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于ASOG、UNIFAC及GE–EOS，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "UNIFAC可利用基团及相互作用数据估算特定混合物活度系数。"
+      },
+      {
+        "label": "B",
+        "text": "UNIFAC从未使用实验关联得到的参数。"
+      },
+      {
+        "label": "C",
+        "text": "GE–EOS借混合规则结合超额Gibbs能模型与EOS。"
+      },
+      {
+        "label": "D",
+        "text": "UNIFAC的剩余项就是纯流体相对理想气体的剩余焓。"
+      }
+    ]
+  },
+  {
+    "id": "M45",
+    "chapters": [
+      11
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "关于工程热力学应用与软件，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "物性方法选择和参数质量会影响模拟可靠性。"
+      },
+      {
+        "label": "B",
+        "text": "软件输出收敛就足以证明设备设计安全。"
+      },
+      {
+        "label": "C",
+        "text": "热力学与动力学、传递过程等需结合服务工程设计。"
+      },
+      {
+        "label": "D",
+        "text": "仅生成Aspen操作步骤便可声称已获得真实模拟结果。"
+      }
+    ]
+  },
+  {
+    "id": "M46",
+    "chapters": [
+      3
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "某定组成理想气体只给出T2=T1、未给p2/p1。以下哪些命题可直接确定成立？",
+    "options": [
+      {
+        "label": "A",
+        "text": "两个端态的摩尔焓相等。"
+      },
+      {
+        "label": "B",
+        "text": "仅凭所给条件一定能确定熵差为零。"
+      },
+      {
+        "label": "C",
+        "text": "两个端态的摩尔内能相等。"
+      },
+      {
+        "label": "D",
+        "text": "仅凭所给条件一定能确定过程的热量为零。"
+      }
+    ]
+  },
+  {
+    "id": "M47",
+    "chapters": [
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "一个气液平衡体系的溶质和溶剂身份、T及溶质分压已给定，但未给Henry常数或可用物性数据；近似假设为理想气相、稀溶液，H=pi/xi。判断以下陈述是否成立。",
+    "options": [
+      {
+        "label": "A",
+        "text": "关系xi≈pi/H适用题设近似。"
+      },
+      {
+        "label": "B",
+        "text": "该物系在题给状态的xi为0.001。"
+      },
+      {
+        "label": "C",
+        "text": "可把Henry常数无条件取为1 Pa。"
+      },
+      {
+        "label": "D",
+        "text": "需查找与题设物系、温度及定义一致的Henry参数才能计算具体xi。"
+      }
+    ]
+  },
+  {
+    "id": "M48",
+    "chapters": [
+      4
+    ],
+    "target": "false",
+    "kind": "multiple",
+    "stem": "对给定温度和入口压力的某真实气体作微小等焓降压，未提供物系、μJT或EOS。选出明确不成立的陈述，其他不能判断的项应标待核。",
+    "options": [
+      {
+        "label": "A",
+        "text": "所有真实气体的节流必使温度降低。"
+      },
+      {
+        "label": "B",
+        "text": "题给状态的微小降压将使温度降低。"
+      },
+      {
+        "label": "C",
+        "text": "若该点μJT<0，微小降压会升温。"
+      },
+      {
+        "label": "D",
+        "text": "只要节流等焓，任何流体温度必不变。"
+      }
+    ]
+  },
+  {
+    "id": "M49",
+    "chapters": [
+      2,
+      3
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "下列陈述针对满足理想气体EOS且具有普通理想气体热力学性质的定组成气体，选择成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "Z=1。"
+      },
+      {
+        "label": "B",
+        "text": "摩尔焓只随T改变。"
+      },
+      {
+        "label": "C",
+        "text": "摩尔内能只随T改变。"
+      },
+      {
+        "label": "D",
+        "text": "定温加压时熵降低。"
+      }
+    ]
+  },
+  {
+    "id": "M50",
+    "chapters": [
+      4
+    ],
+    "target": "false",
+    "kind": "multiple",
+    "stem": "关于闭口绝热可逆过程，选择不成立的项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "热交换为零。"
+      },
+      {
+        "label": "B",
+        "text": "系统熵产生为零。"
+      },
+      {
+        "label": "C",
+        "text": "系统熵变为零。"
+      },
+      {
+        "label": "D",
+        "text": "系统一定不与外界交换功。"
+      }
+    ]
+  },
+  {
+    "id": "M51",
+    "chapters": [
+      8
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "同T下有两个反应的K1=2,K2=3；反应3=反应1+2×反应2，反应式及标准态一致。选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "K3=8。"
+      },
+      {
+        "label": "B",
+        "text": "K3=18。"
+      },
+      {
+        "label": "C",
+        "text": "逆反应3的K=1/18。"
+      },
+      {
+        "label": "D",
+        "text": "所有反应的平衡常数可直接按计量系数加权相加。"
+      }
+    ]
+  },
+  {
+    "id": "M52",
+    "chapters": [
+      5,
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "给出两条命题①某真实溶液γi可大于1；②低压理想气相必保证与之平衡的液相为理想溶液。下列组合陈述成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "①正确。"
+      },
+      {
+        "label": "B",
+        "text": "②正确。"
+      },
+      {
+        "label": "C",
+        "text": "①正确且②错误。"
+      },
+      {
+        "label": "D",
+        "text": "①②都错误。"
+      }
+    ]
+  },
+  {
+    "id": "M53",
+    "chapters": [
+      6
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "给定T，理想液相与理想气相、Poynting修正忽略、两可凝组分的psat均存在。选出可直接用于该条件的关系。",
+    "options": [
+      {
+        "label": "A",
+        "text": "y_i p=x_i psat_i。"
+      },
+      {
+        "label": "B",
+        "text": "等温泡点压力p_b=Σx_i psat_i。"
+      },
+      {
+        "label": "C",
+        "text": "等温露点压力p_d=Σy_i psat_i。"
+      },
+      {
+        "label": "D",
+        "text": "Σy_i=Σx_i=1。"
+      },
+      {
+        "label": "E",
+        "text": "无论处于何种总体组成，两相汽化率都等于0.5。"
+      }
+    ]
+  },
+  {
+    "id": "M54",
+    "chapters": [
+      5,
+      8
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "在反应平衡与相平衡中都使用活度和逸度，选出成立项。",
+    "options": [
+      {
+        "label": "A",
+        "text": "活度定义为实际逸度相对于选定标准态逸度的比。"
+      },
+      {
+        "label": "B",
+        "text": "化学反应平衡的固定标准压力必与体系实际压力相同。"
+      },
+      {
+        "label": "C",
+        "text": "平衡常数须与所采用反应式和标准态一致。"
+      },
+      {
+        "label": "D",
+        "text": "改变活度标准态时可以保持各组元活度数值一律不变而不需要换算。"
+      }
+    ]
+  },
+  {
+    "id": "M55",
+    "chapters": [
+      3,
+      4
+    ],
+    "target": "true",
+    "kind": "multiple",
+    "stem": "以下使用温标与单位的说法成立的是。",
+    "options": [
+      {
+        "label": "A",
+        "text": "30℃到50℃的温差为20 K。"
+      },
+      {
+        "label": "B",
+        "text": "计算Carnot效率可将绝对温度400 K、300 K直接换成摄氏数值后取比。"
+      },
+      {
+        "label": "C",
+        "text": "以Pa和m³配合J作为pV的能量单位是自洽的。"
+      },
+      {
+        "label": "D",
+        "text": "气体状态方程pV=RT可无条件将摄氏温度代入T。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "title": "化工热力学（第三版）",
+  "author": "夏淑倩、马沛生、李永红 主编",
+  "edition": 3,
+  "publisher": "化学工业出版社",
+  "publication": "2023.8（CIP）；2023.9 第3版第1次印刷",
+  "isbn": "978-7-122-43438-8",
+  "source_sha256": "05165c0c1c7f39e8ca8a6fd36524c4021cbaf820bd343e5e38411e4357b05aca",
+  "pdf_pages": 382,
+  "page_mapping": "主修/辅修正文及后置内容：PDF页=印刷页+15；从目录、书签与页面页码交叉验证。封面、前言、目录用PDF页。",
+  "electronic_appendices": "印刷p.358仅列附录1–13，未包含独立电子版数据表。",
+  "source_distribution": "原PDF不随包分发；使用者需持有并核对本版本。",
+  "cangjie_version": "2.5.0",
+  "printed_page_range": [
+    1,
+    366
+  ],
+  "mapping_note": "仅此哈希匹配 PDF 的正文至参考文献使用 +15；PDF 1–15 与 382 无印刷页映射。",
+  "provenance": "原始能力卡由仓颉 2.5.0 辅助整理，后续补充了课程概念辨析和自测。索引仅供定位，引用前需核对原页。"
+}

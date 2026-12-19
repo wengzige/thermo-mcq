@@ -1,0 +1,362 @@
+[
+  {
+    "id": "S01a",
+    "chapter": 1,
+    "context": "经典化工热力学的研究范围",
+    "statement": "平衡热力学能给出过程可能性和限度。"
+  },
+  {
+    "id": "S01b",
+    "chapter": 1,
+    "context": "经典化工热力学的研究范围",
+    "statement": "可利用平衡热力学判断过程的可行方向及极限。"
+  },
+  {
+    "id": "S01c",
+    "chapter": 1,
+    "context": "经典化工热力学的研究范围",
+    "statement": "仅用平衡热力学即可求得过程达到平衡的时间。"
+  },
+  {
+    "id": "S02a",
+    "chapter": 2,
+    "context": "普通纯物质临界点判据",
+    "statement": "临界点处临界等温线的一阶和二阶体积偏导为零。"
+  },
+  {
+    "id": "S02b",
+    "chapter": 2,
+    "context": "普通纯物质临界点判据",
+    "statement": "临界等温线在临界条件下具有水平拐点。"
+  },
+  {
+    "id": "S02c",
+    "chapter": 2,
+    "context": "普通纯物质临界点判据",
+    "statement": "临界等温线上任意一点的一阶和二阶体积偏导均为零。"
+  },
+  {
+    "id": "S03a",
+    "chapter": 2,
+    "context": "题干明确 V 是摩尔体积",
+    "statement": "压缩因子定义为 Z=pV/(RT)。"
+  },
+  {
+    "id": "S03b",
+    "chapter": 2,
+    "context": "题干明确 V 是摩尔体积",
+    "statement": "真实气体的状态关系可写作 pV=ZRT。"
+  },
+  {
+    "id": "S03c",
+    "chapter": 2,
+    "context": "题干明确 V 是摩尔体积",
+    "statement": "压缩因子只要在某一有限压力等于1，该气体全部性质便与理想气体相同。"
+  },
+  {
+    "id": "S04a",
+    "chapter": 2,
+    "context": "纯物质立方 EOS，亚临界温度",
+    "statement": "存在三个实根不必然说明汽液平衡。"
+  },
+  {
+    "id": "S04b",
+    "chapter": 2,
+    "context": "纯物质立方 EOS，亚临界温度",
+    "statement": "仅从实根个数不能确认体系处于饱和态。"
+  },
+  {
+    "id": "S04c",
+    "chapter": 2,
+    "context": "纯物质立方 EOS，亚临界温度",
+    "statement": "三个实根出现就必定处于汽液共存的饱和状态。"
+  },
+  {
+    "id": "S05a",
+    "chapter": 3,
+    "context": "同基准、定组成的理想气体",
+    "statement": "等温变化的焓变为零。"
+  },
+  {
+    "id": "S05b",
+    "chapter": 3,
+    "context": "同基准、定组成的理想气体",
+    "statement": "初末温度相同，理想气体的比焓保持不变。"
+  },
+  {
+    "id": "S05c",
+    "chapter": 3,
+    "context": "同基准、定组成的理想气体",
+    "statement": "所有真实气体在等温变化时的焓变均为零。"
+  },
+  {
+    "id": "S06a",
+    "chapter": 3,
+    "context": "计算温度差（非绝对温度）",
+    "statement": "升温 5 摄氏度等同于升温 5 K。"
+  },
+  {
+    "id": "S06b",
+    "chapter": 3,
+    "context": "计算温度差（非绝对温度）",
+    "statement": "若 Δt=5℃，则 ΔT=5 K。"
+  },
+  {
+    "id": "S06c",
+    "chapter": 3,
+    "context": "计算温度差（非绝对温度）",
+    "statement": "温度为 5℃ 与绝对温度 5 K 等价。"
+  },
+  {
+    "id": "S07a",
+    "chapter": 4,
+    "context": "一般热力学系统",
+    "statement": "任何系统的熵变都非负。"
+  },
+  {
+    "id": "S07b",
+    "chapter": 4,
+    "context": "一般热力学系统",
+    "statement": "无论系统与环境如何交换热量，系统熵绝不减少。"
+  },
+  {
+    "id": "S07c",
+    "chapter": 4,
+    "context": "一般热力学系统",
+    "statement": "孤立系统的熵不能自发减少。"
+  },
+  {
+    "id": "S08a",
+    "chapter": 4,
+    "context": "教材通常的稳态绝热节流模型，动势能忽略",
+    "statement": "节流前后比焓相等。"
+  },
+  {
+    "id": "S08b",
+    "chapter": 4,
+    "context": "教材通常的稳态绝热节流模型，动势能忽略",
+    "statement": "常规节流为等焓过程。"
+  },
+  {
+    "id": "S08c",
+    "chapter": 4,
+    "context": "教材通常的稳态绝热节流模型，动势能忽略",
+    "statement": "节流前后比熵也必须相等。"
+  },
+  {
+    "id": "S09a",
+    "chapter": 4,
+    "context": "同一稳态蒸气压缩循环，正值定义供热和制冷量",
+    "statement": "热泵 COP 等于制冷 COP 加1。"
+  },
+  {
+    "id": "S09b",
+    "chapter": 4,
+    "context": "同一稳态蒸气压缩循环，正值定义供热和制冷量",
+    "statement": "同一循环供热系数比制冷系数大1。"
+  },
+  {
+    "id": "S09c",
+    "chapter": 4,
+    "context": "同一稳态蒸气压缩循环，正值定义供热和制冷量",
+    "statement": "制冷 COP 与热机效率一样必小于1。"
+  },
+  {
+    "id": "S10a",
+    "chapter": 5,
+    "context": "定温定压的 Lewis–Randall 理想混合物",
+    "statement": "理想混合物的超额 Gibbs 自由能为零。"
+  },
+  {
+    "id": "S10b",
+    "chapter": 5,
+    "context": "定温定压的 Lewis–Randall 理想混合物",
+    "statement": "相对于同温同压同组成的理想混合物参照，理想混合物的 G 偏差为零。"
+  },
+  {
+    "id": "S10c",
+    "chapter": 5,
+    "context": "定温定压的 Lewis–Randall 理想混合物",
+    "statement": "两个不同组元以非零比例形成理想混合物时，混合 Gibbs 自由能也为零。"
+  },
+  {
+    "id": "S11a",
+    "chapter": 5,
+    "context": "标准态采用对称 LR 标准，非纯组分混合物",
+    "statement": "某一组成处某组分活度系数为1，不足以证明整个组成区间理想。"
+  },
+  {
+    "id": "S11b",
+    "chapter": 5,
+    "context": "标准态采用对称 LR 标准，非纯组分混合物",
+    "statement": "局部 γ_i=1 不能推出全组成域均满足 LR 理想关系。"
+  },
+  {
+    "id": "S11c",
+    "chapter": 5,
+    "context": "标准态采用对称 LR 标准，非纯组分混合物",
+    "statement": "只要某组分在某一组成处 γ_i=1，整个溶液在所有组成下必理想。"
+  },
+  {
+    "id": "S12a",
+    "chapter": 6,
+    "context": "无外场与界面曲率效应的宏观汽液平衡",
+    "statement": "每个可在两相交换的组分的化学势在两相相等。"
+  },
+  {
+    "id": "S12b",
+    "chapter": 6,
+    "context": "无外场与界面曲率效应的宏观汽液平衡",
+    "statement": "各相间同一种可交换组分的偏摩尔 Gibbs 自由能相等。"
+  },
+  {
+    "id": "S12c",
+    "chapter": 6,
+    "context": "无外场与界面曲率效应的宏观汽液平衡",
+    "statement": "在任意汽液平衡中，每一组分的汽相摩尔分数都等于其液相摩尔分数。"
+  },
+  {
+    "id": "S13a",
+    "chapter": 7,
+    "context": "物性估算方法",
+    "statement": "基团贡献法结果是估算值。"
+  },
+  {
+    "id": "S13b",
+    "chapter": 7,
+    "context": "物性估算方法",
+    "statement": "利用结构基团推测物性不等同于直接实验测得。"
+  },
+  {
+    "id": "S13c",
+    "chapter": 7,
+    "context": "物性估算方法",
+    "statement": "只要使用基团贡献法，任何未知化合物的估算结果都可视为精确实测值。"
+  },
+  {
+    "id": "S14a",
+    "chapter": 8,
+    "context": "给定反应式、固定标准态和温度",
+    "statement": "理想气体反应的热力学平衡常数不因系统总压改变而改变。"
+  },
+  {
+    "id": "S14b",
+    "chapter": 8,
+    "context": "给定反应式、固定标准态和温度",
+    "statement": "温度及标准态固定时，改变总压并不改变该反应的标准平衡常数。"
+  },
+  {
+    "id": "S14c",
+    "chapter": 8,
+    "context": "给定反应式、固定标准态和温度",
+    "statement": "恒温改变总压在任何理想气体反应中都不会改变平衡组成。"
+  },
+  {
+    "id": "S15a",
+    "chapter": 9,
+    "context": "辛醇/水分配系数，规定同一种中性溶质浓度基准",
+    "statement": "Kow 为辛醇相溶质浓度与水相溶质浓度之比。"
+  },
+  {
+    "id": "S15b",
+    "chapter": 9,
+    "context": "辛醇/水分配系数，规定同一种中性溶质浓度基准",
+    "statement": "辛醇相中的平衡浓度除以水相中的平衡浓度得到 Kow。"
+  },
+  {
+    "id": "S15c",
+    "chapter": 9,
+    "context": "辛醇/水分配系数，规定同一种中性溶质浓度基准",
+    "statement": "Kow 等于水相浓度除以辛醇相浓度。"
+  },
+  {
+    "id": "S16a",
+    "chapter": 10,
+    "context": "UNIFAC 常规模型",
+    "statement": "UNIFAC 可以借助基团参数估算液相活度系数。"
+  },
+  {
+    "id": "S16b",
+    "chapter": 10,
+    "context": "UNIFAC 常规模型",
+    "statement": "由分子结构中基团及其相互作用信息预测非理想液相的活度系数。"
+  },
+  {
+    "id": "S16c",
+    "chapter": 10,
+    "context": "UNIFAC 常规模型",
+    "statement": "UNIFAC 无需任何基团参数，就能精确给出任意体系的活度系数。"
+  },
+  {
+    "id": "S17a",
+    "chapter": 11,
+    "context": "采用工程流程模拟软件",
+    "statement": "软件结果依赖模型、数据及设置。"
+  },
+  {
+    "id": "S17b",
+    "chapter": 11,
+    "context": "采用工程流程模拟软件",
+    "statement": "计算物性包及输入条件选择会影响流程模拟结果。"
+  },
+  {
+    "id": "S17c",
+    "chapter": 11,
+    "context": "采用工程流程模拟软件",
+    "statement": "流程模拟收敛即可证明选用的热力学模型和物性数据正确。"
+  },
+  {
+    "id": "S18a",
+    "chapter": 4,
+    "context": "教材功的符号约定（系统收入为正）",
+    "statement": "系统对外输出轴功时，轴功取负值。"
+  },
+  {
+    "id": "S18b",
+    "chapter": 4,
+    "context": "教材功的符号约定（系统收入为正）",
+    "statement": "设备向环境提供轴功，按本书符号记为负。"
+  },
+  {
+    "id": "S18c",
+    "chapter": 4,
+    "context": "教材功的符号约定（系统收入为正）",
+    "statement": "按本书符号，系统向环境做功时轴功为正。"
+  },
+  {
+    "id": "U01",
+    "chapter": 4,
+    "context": "只给真实气体节流降压，未给温度、压力范围或物性。",
+    "statement": "该气体本次实际节流后是否降温？"
+  },
+  {
+    "id": "U02",
+    "chapter": 6,
+    "context": "只给纯物质的饱和温度、压力，无相量或其他性质。",
+    "statement": "本次平衡样品的气相质量分数是否为0.4？"
+  },
+  {
+    "id": "U03",
+    "chapter": 8,
+    "context": "指定温度下反应平衡，未给标准 Gibbs 能或平衡常数。",
+    "statement": "该反应平衡常数是否大于1？"
+  },
+  {
+    "id": "U04",
+    "chapter": 5,
+    "context": "只给出溶液某组分的活度系数数值但未说明标准态。",
+    "statement": "这个数值是否是 Henry 标准下的 γ_i*？"
+  },
+  {
+    "id": "U05",
+    "chapter": 4,
+    "context": "题面图中的温度数值无法辨认，题目要求确定实际 Carnot 制冷系数。",
+    "statement": "COP 是否等于3？"
+  },
+  {
+    "id": "U06",
+    "chapter": 6,
+    "context": "只给混合物的总组成，无 K 值、温压或相态。",
+    "statement": "它在指定但未给出的操作条件下是否发生汽液分相？"
+  }
+]
