@@ -21,7 +21,15 @@
 
 单选、判断题也能做。发一整页截图，就让它按原题号列答案，只讲你拿不准的几项。复习时，试试让它“从第六章出三道相平衡题，一次一道，等我答完再讲”。
 
-[分章易错点](references/exam/chapter-guide.md) · [55 道多选题和 60 条判断练习](references/exam/evaluation.md) · [公式推导与计算](references/compute-routing.md)
+## 🔍 这套 Skill 是怎么做的？
+
+我们给教材的 [11 章、197 个小节](resources/section-index.csv)建了索引，借助[仓颉 2.5.0](resources/source-manifest.json)把常用公式、例题和适用条件整理成 [32 张专题卡](references/compute-routing.md)。再结合课程错题，逐步补充到 [81 条概念辨析](references/exam/chapter-guide.md)。
+
+ThermoMCQ 采用**单 Agent 架构**，没有微调模型。平时逐项判断，遇到疑点再按需检索。比如上面那道题，翻到[第 4 章 §4.2](references/exam/chapter-04.md)就能查到绝热和等熵的区别。
+
+[自编练习](references/exam/evaluation.md)里有 **55 道多选题**，包括选错误项、组合判断和数值计算。**60 条判断题**里有 18 组对照题，专门考同义改写和条件变化。比如“任何系统的熵都不会减少”，把“任何系统”换成“孤立系统”，答案就从错变成了对。
+
+计算部分另有 [342 项数值检查](resources/REQUIREMENTS.md)。拿闪蒸来说，脚本用二分法算汽化率，测试时再用 [Brent 法](resources/regression.py)独立求解，核对两边的结果。
 
 ## 在 Codex 里用
 
