@@ -1,4 +1,4 @@
-# Chemical Thermodynamics · Founding team
+# ThermoMCQ
 # Skill design and implementation: @wengzige
 # Contributed exercise materials: Jiahe Chen (@kiritokazuto-001)
 # SPDX-License-Identifier: LicenseRef-Chemical-Thermodynamics-NC-1.0 — see ../LICENSE

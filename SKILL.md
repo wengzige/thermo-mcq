@@ -9,7 +9,7 @@ description: >-
 
 # ThermoMCQ · 化工热力学选择题
 
-**创始团队**　[@wengzige](https://github.com/wengzige) 负责 Skill 的整体设计与搭建，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供部分习题材料。
+[@wengzige](https://github.com/wengzige) 负责 Skill 的整体设计与搭建，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供部分习题材料。
 
 [使用与署名条款](LICENSE) · [参与改进](CONTRIBUTING.md)
 
