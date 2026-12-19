@@ -1,10 +1,14 @@
-# ThermoMCQ · 化工热力学选择题
+<p align="center"><strong>简体中文</strong>　·　<a href="README.en.md">English</a></p>
+
+# ![ThermoMCQ · 化工热力学选择题](assets/thermo-mcq.svg)
 
 **多选题漏了哪一项？概念题换个条件，答案还一样吗？**
 
-把题目和你选的答案一起发给 Codex，ThermoMCQ 会逐项判断，解释分歧出在哪儿。单选、判断题也能做，还可以直接发一整页截图。
+把化工热力学题目和你选的答案一起发给 Codex，ThermoMCQ 会逐项判断，解释分歧出在哪儿。单选、判断题也能做，还可以直接发一整页截图。
 
 这个 Skill 面向[天津大学《化工热力学》课程](https://www.icourse163.org/course/tju-1002579001)，按夏淑倩、马沛生、李永红主编的《化工热力学（第三版）》（化学工业出版社，2023）编排。非官方项目，不附教材 PDF。
+
+[安装与试用](#在-codex-里试试)　·　[按章复习](references/exam/chapter-guide.md)　·　[计算示例](#自己跑一次闪蒸计算)　·　[参与改进](CONTRIBUTING.md)
 
 ## 🧩 我选了 A、C，D 要不要选？
 
@@ -35,6 +39,8 @@ ThermoMCQ 采用**单 Agent 架构**。模型先逐项判断，遇到疑点再�
 
 ## 在 Codex 里试试
 
+只做题、看解析，无需另装 Python。安装到个人技能目录后，其他项目也可以使用。
+
 ```bash
 git clone https://github.com/wengzige/thermo-mcq.git "$HOME/.agents/skills/thermo-mcq"
 ```
@@ -51,9 +57,36 @@ $thermo-mcq 先按题号列答案。第 3 题我选了 BC，帮我看看 A 到�
 
 复习时也可以让它“从第六章出三道相平衡多选题，一次一道，等我答完再讲”。
 
+**英文题也可以。** 默认跟着你的提问语言回答。试试把同一道题换成英文问，或者直接说“用中文讲解，保留英文术语”。[术语表](references/glossary.md)有中英对照，章节笔记和离线题库主要用中文。
+
+```text
+$thermo-mcq Does adiabatic always mean isentropic? Give one counterexample.
+```
+
+<details>
+<summary>找不到技能，或只想临时试一下？</summary>
+
+检查文件是否在 `~/.agents/skills/thermo-mcq/SKILL.md`，留意解压后有没有多套一层目录。仍然找不到时，重启 Codex。
+
+只试一次的话，用能读本地文件的模型打开解压目录，告诉它“请先读当前目录的 SKILL.md，再帮我分析这道题”。需要查教材原话或图表时，请另附你有权使用的原页。
+
+</details>
+
+## 自己跑一次闪蒸计算
+
+不打开 Codex 也能算。进入含 `SKILL.md` 的目录，用 Python 3.9+ 运行下面这行。这个例子只用标准库。
+
+```bash
+python3 resources/calc.py --request examples/flash.json
+```
+
+[示例进料](examples/flash.json)中两种组分各占一半，给定平衡比 K = (2, 0.5)。结果应为汽化率 `β ≈ 0.5`，液相组成 `x ≈ (0.3333, 0.6667)`，气相组成 `y ≈ (0.6667, 0.3333)`。这是给定 K 值的代数解，真实物系还要检查模型适用性和相稳定性。
+
+[计算接口与单位](resources/CONTRACT.md) · [可选依赖与测试](resources/REQUIREMENTS.md) · [自编题导出与评分](references/exam/evaluation.md)
+
 ---
 
-[@wengzige](https://github.com/wengzige) 设计并搭建了这个 Skill，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供了部分习题材料。欢迎非商业使用和改编，分享时请[保留署名并注明改动](LICENSE)。
+[@wengzige](https://github.com/wengzige) 设计并搭建了这个 Skill，Jiahe Chen（[@kiritokazuto-001](https://github.com/kiritokazuto-001)）提供了部分习题材料。欢迎非商业使用和改编，分享时请[保留署名并注明改动](LICENSE)。学习资料和插画采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)，Python 代码另有非商业许可。
 
 ## 一起改进 👋
 

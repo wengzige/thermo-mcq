@@ -4,7 +4,7 @@ license: CC BY-NC-SA 4.0 for original materials. Python code under separate nonc
 description: >-
   化工热力学多选题、概念选择题、判断题与错题复盘。对照用户作答逐项分析漏选、错选与条件变化，支持截图、批量题和按章练习，也处理公式推导、状态方程、焓熵、热力循环、逸度与活度、相平衡、闪蒸和反应平衡计算。
   面向天津大学《化工热力学》课程，参考夏淑倩、马沛生、李永红主编的《化工热力学（第三版）》（化学工业出版社，2023 年）。
-  Use for chemical thermodynamics multiple-choice and multiple-select questions, concept checks, derivations and calculations.
+  Use in English or Chinese for chemical thermodynamics MCQs, select-all-that-apply questions, concept checks, derivations, phase equilibria and energy balances.
 ---
 
 # ThermoMCQ · 化工热力学选择题
@@ -14,6 +14,12 @@ description: >-
 [使用与署名条款](LICENSE) · [参与改进](CONTRIBUTING.md)
 
 按用户要求的详略和格式回答。普通概念题先给结论和关键理由。计算题交代采用的模型、必要条件和带单位的结果。使用下列相对路径时，以本文件所在目录为根目录。
+
+## 回答语言 / Language
+
+Follow the user’s requested language. Otherwise, answer in the language of their request, even when the question or screenshot uses another language. If they send only a question, use its language. For English requests, explain in English using the [bilingual glossary](references/glossary.md). Keep original option labels, negations, units, subscripts and sign conventions. In particular, distinguish “select all that apply” from “select the incorrect statements.”
+
+中文和英文都可以用于讲解、推导和练习。用户要中英对照时，先给一次答案，再按要求对照解释。英文练习可转述中文题面，保留各选项含义和编号。离线评分须用导出的原始试卷，勿改写 JSON 文件或翻译字段名。
 
 ## 选择、判断与截图
 
